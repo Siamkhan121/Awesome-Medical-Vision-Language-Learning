@@ -62,6 +62,7 @@
 - [BioViL-T] Learning to Exploit Temporal Structure for Biomedical Vision–Language Processing. CVPR 2023. [[paper](https://arxiv.org/pdf/2301.04558.pdf)]
 
 - MedKLIP: Medical Knowledge Enhanced Language-Image Pre-Training. arxiv 2023. [[paper](https://arxiv.org/pdf/2301.02228.pdf)] [[code](https://chaoyi-wu.github.io/MedKLIP/)]
+- [LLaVA-Med] LLaVA-Med: Training a Large Language-and-Vision Assistant for Biomedicine in One Day. arxiv 2023. [[paper](https://arxiv.org/abs/2306.00890)][[code](https://github.com/microsoft/LLaVA-Med)]
 
 **2022**
 
